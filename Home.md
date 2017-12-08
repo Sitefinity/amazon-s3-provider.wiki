@@ -29,6 +29,31 @@ For more about Sitefinity's recycle bin feature see [Recycle bin](http://docs.si
 
 * Sitefinity's Amazon S3 provider points to a specific storage bucket (its name is set on the provider's parameters).  Items which are uploaded to Sitefinity's library are stored in that bucket, under a folder which matches the name of the library.
 
+* You need the following minimum set of permissions, defined in the Amazon bucket policy: "s3:PutObject", "s3:GetObject", "s3:ListBucket", "s3:DeleteObject", "s3:PutObjectAcl"
+
+```
+{
+    "Version": "XXX",
+    "Statement": [
+        {
+            "Sid": "VisualEditor0",
+            "Effect": "Allow",
+            "Action": [
+                "s3:PutObject",
+                "s3:GetObject",
+                "s3:ListBucket",
+                "s3:DeleteObject",
+                "s3:PutObjectAcl"
+            ],
+            "Resource": [
+                "arn:aws:s3:::your_bucket_name/*",
+                "arn:aws:s3:::your_bucket_name"
+            ]
+        }
+    ]
+} 
+```
+
 ***
 
 # Getting and Setting Properties (HTTP Headers)
