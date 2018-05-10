@@ -101,6 +101,12 @@ If you place the folder elsewhere, you will have to resolve those references man
 1. Add the built binary Telerik.Sitefinity.Amazon.dll as a reference to your SitefinityWebApp project.
 1. Make sure both Telerik.Sitefinity.Amazon.dll and AWSSDK.dll are copied to the bin folder of your Sitefinity web application.
 
+If you activated the Web security module and have images or other media on your website that are served from another domain like Azure or Amazon Web Services, you must add the domain names in the module’s HTTP response headers. To do so:
+1.	Navigate to _Administration_ » _Settings_ » _Advanced_.
+2.	In the tree on the left, expand _WebSecurity_ » _HttpSecurityHeaders_ » _ResponseHeaders_.
+3.	Under _Content Security Policy_, for images add the domain next to the **img-src** headers and for videos – next to the **media-src** header.
+For more information, see [Web security module](https://docs.sitefinity.com/110/web-security-module).
+
 ## Register the provider in Sitefinity's configuration:
 
 1. On Sitefinity's Backend's main menu go to the advanced Settings: *Administration » Settings*, and click *Advanced*.
