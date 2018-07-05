@@ -114,17 +114,31 @@ For more information, see [Web security module](https://docs.sitefinity.com/110/
 3. Fill in the Name and Title for your provider.
 In the ProviderType field, enter the assembly qualified name of your provider's class.
 Click *Save changes*.
-4. On the tree, navigate to your newly created provider » *Parameters* and click *Create new*.
-In the *Key* field enter **accessKeyId**, in the *Value* field enter your Amazon S3 Access Key.
-Click *Save changes*.
-5. On the tree navigate again to your newly created provider » *Parameters* and again click *Create new*.
-In the *Key* field enter **secretKey**, in the *Value* field enter your Amazon S3 Secret Key.
-Click *Save changes*.
-6. On the tree navigate again to your newly created provider » *Parameters* and again click *Create new*.
-In the *Key* field enter **bucketName**, in the *Value* field enter the name of the Amazon S3 bucket which you wish to associate with this provider.
-6. On the tree navigate again to your newly created provider » *Parameters* and again click *Create new*.
-In the *Key* field enter **regionEndpoint**, in the *Value* field enter the region endpoint which you wish to associate with this provider.
-Click *Save changes*.
+4. Navigate to your newly created provider and:  
+   a. Open *Parameters* and click *Create new*.  
+   b. In the *Key* field enter **accessKeyId**.  
+   c. In the *Value* field enter your Amazon S3 Access Key.  
+   d. Click *Save changes*.
+5. Navigate to your newly created provider and:  
+   a. Open *Parameters* and again click *Create new*.  
+   b. In the *Key* field enter **secretKey**.  
+   c. In the *Value* field enter your Amazon S3 Secret Key.  
+   d. Click *Save changes*.
+6. Navigate to your newly created provider and:  
+    a. Open *Parameters* and again click *Create new*.  
+    b. In the *Key* field enter **bucketName**.  
+    c. In the *Value* field enter the name of the Amazon S3 bucket which you wish to associate with this provider.  
+    d. Click *Save changes*.
+6. Navigate to your newly created provider and:  
+   a. Open *Parameters* and again click *Create new*.  
+   b. In the *Key* field enter **regionEndpoint**.     
+   c. In the *Value* field enter the region endpoint which you wish to associate with this provider.  
+   d. Click *Save changes*.  
+6. Тhe default item URL is built using HTTPS. In case you want to explicitly change to HTTP or HTTPS protocol, navigate to your newly created provider and:  
+    a. Open *Parameters* and click *Create new*.    
+    b. In the *Key* field enter **urlScheme**.  
+    c. In the *Value* field enter either *http* or *https*.  
+    d. Click *Save changes*.  
 
 ###About the regionEndpoint parameter:
 As of version 2 of Amazon's S3 SDK, the **TransferUtility** (used by this project) requires the storage's region endpoint. Thus, in order to get this sample to work, you will need to know your at least one of your storage's region endpoints.
