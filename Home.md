@@ -1,5 +1,4 @@
-Alon Rotem, Sitefinity SDK & Documentation team, 2013/01.   
-**[Last update: 2015/02/10]**
+**[Last update: 2021/08/25]**
  
 # Overview
 
@@ -160,6 +159,12 @@ In the drop-down list, on the dialog which pops up, select your Amazon S3 Blob P
 ![Select AmazonS3BlobProvider for the library's blob storage](https://raw.githubusercontent.com/Sitefinity/amazon-s3-provider/master/Screenshots/03%20Move%20Lib.png)
 
 Now the binary data of items in your selected library will be persisted in Amazon's S3 storage instead of Sitefinity's database.
+
+## Register the domain with Sitefinity's Web Security module.
+Sitefinity restricts the loading of external images via the Content-Security-Policy header. To fix the 404's for the images in the back-end
+you need to go to edit the Header value under /Administration/Settings/Advanced -> WebSecurity/HttpSecurityHeaders/Response Headers/Content-Security-Policy. Look for img-src and add the domain there. For more detailed configuration refer to [this article](https://www.progress.com/documentation/sitefinity-cms/content-security-policy-http-header-syntax-reference)
+
+
 
 ***
 
